@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+pandas
+numpy
+openpyxl
+python-multipart
+ortools
+python-dotenv
